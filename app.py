@@ -770,6 +770,11 @@ div[data-testid="stMainBlockContainer"] div[data-testid="stHorizontalBlock"]:fir
     height: fit-content !important;
     z-index: 10 !important;
 }
+div[data-testid="stMainBlockContainer"] div[data-testid="stHorizontalBlock"]:first-of-type > div[data-testid="stColumn"]:first-child [data-testid="stVerticalBlockBorderWrapper"] > div {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 76vh !important;
+}
 section[data-testid="stSidebar"], [data-testid="collapsedControl"] {
     display: none !important;
 }
@@ -855,7 +860,7 @@ div.stButton > button[kind="secondary"]:hover { border-color: #38bdf8 !important
 .risk-high-ov { position: absolute; inset: 0; background: linear-gradient(95deg, rgba(127, 29, 29, 0.96) 0%, rgba(153, 27, 27, 0.72) 48%, rgba(127, 29, 29, 0.15) 100%); z-index: 1; }
 .risk-low-card { position: relative; overflow: hidden; background: #14532d; border: 1.5px solid #4ade80; border-radius: 20px !important; padding: 18px 22px; margin-top: 6px; margin-bottom: 10px; box-shadow: 0 12px 28px rgba(34, 197, 94, 0.42); }
 .risk-low-ov { position: absolute; inset: 0; background: linear-gradient(95deg, rgba(20, 83, 45, 0.96) 0%, rgba(22, 101, 52, 0.72) 48%, rgba(20, 83, 45, 0.15) 100%); z-index: 1; }
-.safety-box { position: relative; overflow: hidden; background: #0b1d36; border: 1px solid rgba(56, 189, 248, 0.28); width: 100%; max-width: 100%; margin: 16px 0 12px 0; border-radius: 20px !important; padding: 16px 12px 54px 12px; text-align: center; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
+.safety-box { position: relative; overflow: hidden; background: #0b1d36; border: 1px solid rgba(56, 189, 248, 0.28); width: 100%; max-width: 100%; margin-top: auto !important; margin-bottom: auto !important; border-radius: 20px !important; padding: 16px 12px 54px 12px; text-align: center; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
 .safety-ov { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 29, 54, 0.92) 0%, rgba(11, 29, 54, 0.62) 55%, rgba(11, 29, 54, 0.15) 100%); z-index: 1; }
 div[data-testid="stPlotlyChart"] { background: transparent !important; }
 </style>"""
