@@ -2,7 +2,7 @@
 
 An interactive **Machine Learning & Generative AI decision-support web application** built with Python and Streamlit to forecast avalanche risk in real time, monitor live mountain telemetry across 25+ global trekking destinations, and analyze historical avalanche disasters.
 
-🔗 **Live Web App:** [Open Avalanche Predictor](https://streamlit.app)
+🔗 **Live Web App:** [Open Avalanche Predictor](https://YOUR_STREAMLIT_APP_URL.streamlit.app)
 
 ---
 
@@ -28,7 +28,7 @@ An interactive **Machine Learning & Generative AI decision-support web applicati
 1. Clone the repository:
    ```bash
    git clone https://github.com
-   cd avalanche_predicotr_ai
+   cd avalanche-predictor-ai
    ```
 2. Install dependencies:
    ```bash
